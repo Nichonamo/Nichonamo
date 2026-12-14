@@ -78,9 +78,3 @@ Android app that classifies coffee quality from images.
 </p>
 
 <br/>
-
-## Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nichonamo/Nichonamo/output/snake.svg" alt="Contribution snake" width="100%" />
-</p>
