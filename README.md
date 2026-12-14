@@ -81,10 +81,6 @@ Android app that classifies coffee quality from images.
 
 ## Activity
 
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nichonamo&bg_color=0d1117&color=10b981&line=10b981&point=ffffff&area=true&hide_border=true" width="100%" />
-</p>
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nichonamo&layout=compact&theme=transparent&title_color=10b981&text_color=9ca3af&hide_border=true&hide=php,blade,java" />
+<p align="center">
+  <img src="https://ghchart.rshah.org/10b981/Nichonamo" alt="Contribution graph" width="100%" />
 </p>
