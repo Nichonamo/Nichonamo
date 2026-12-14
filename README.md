@@ -80,7 +80,3 @@ Android app that classifies coffee quality from images.
 <br/>
 
 ## Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/10b981/Nichonamo" alt="Contribution graph" width="100%" />
-</p>
